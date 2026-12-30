@@ -13,4 +13,7 @@ web/dist/
 logs/ui/
 # 启动器首次运行标志（本地安装依赖后生成，不进仓库）
 .initialized
+# 启动器运行日志（闪退排查用，不进仓库）
+launcher.log
+
 
