@@ -11,3 +11,6 @@ venv/
 web/node_modules/
 web/dist/
 logs/ui/
+# 启动器首次运行标志（本地安装依赖后生成，不进仓库）
+.initialized
+
