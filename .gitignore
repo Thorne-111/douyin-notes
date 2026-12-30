@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+logs/
+notes/
+data/
+.concord/
+.agent/
+*.log
+.venv/
+venv/
+web/node_modules/
+web/dist/
+logs/ui/
